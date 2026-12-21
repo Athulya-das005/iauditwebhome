@@ -1,35 +1,36 @@
 import type { Metadata } from "next";
-import Iso9001ManufacturingNcBlogContent from "./Iso9001ManufacturingNcBlogContent";
+import CommonIso9001AuditFindingsManufacturingBlogContent from "./CommonIso9001AuditFindingsManufacturingBlogContent";
 
 const pageUrl = "https://iaudit.global/blog/common-iso-9001-nonconformities-manufacturing";
-const ogImage = "https://iaudit.global/images/manufacturing-bg.webp";
-const title = "Common ISO 9001 Nonconformities in Manufacturing | iAudit";
+const ogImage = "https://iaudit.global/images/blog/common-iso-9001-nonconformities-manufacturing.jpg";
+const title = "Common ISO 9001 Audit Findings in Manufacturing";
 const description =
-    "Discover common ISO 9001 nonconformities in manufacturing and learn how to prevent recurring findings through structured internal audits and trend analysis.";
+    "See nine common ISO 9001 audit findings in manufacturing, with clause references, evidence to check and a free manufacturing audit checklist.";
 
 export const metadata: Metadata = {
     title,
     description,
     keywords: [
+        "common ISO 9001 audit findings manufacturing",
         "ISO 9001 nonconformities manufacturing",
-        "common ISO 9001 findings",
-        "manufacturing internal audit",
-        "ISO 9001 audit nonconformities",
-        "corrective action tracking",
-        "ISO 9001 compliance manufacturing",
+        "ISO 9001:2026 manufacturing audit",
+        "overdue calibration ISO 9001",
+        "batch traceability ISO 9001",
+        "manufacturing audit checklist",
+        "ISO 9001 clause 8.6",
+        "ISO 9001 clause 8.7",
+        "corrective action verification",
     ],
-    authors: [{ name: "iAudit Global" }],
+    authors: [{ name: "Mathew Chiweda" }, { name: "iAudit Global" }],
     robots: { index: true, follow: true },
-    alternates: {
-        canonical: pageUrl,
-    },
+    alternates: { canonical: pageUrl },
     openGraph: {
         type: "article",
         title,
         description,
         url: pageUrl,
         siteName: "iAudit Global",
-        images: [{ url: ogImage }],
+        images: [{ url: ogImage, width: 1200, height: 675, alt: title }],
         locale: "en_GB",
     },
     twitter: {
@@ -50,35 +51,9 @@ const jsonLd = {
             "@id": "https://iaudit.global/#organization",
             name: "iAudit Global",
             url: "https://iaudit.global/",
-            logo: {
-                "@type": "ImageObject",
-                url: "https://iaudit.global/iaudit-logo-new.png",
-            },
-            description:
-                "iAudit Global is an ISO audit management platform built by certified auditors to help organisations manage ISO 9001, ISO 14001, ISO 45001, and ISO 27001 audits using PDCA-driven workflows.",
-            sameAs: [
-                "https://www.linkedin.com/company/iaudit-global",
-                "https://twitter.com/iauditglobal",
-            ],
-        },
-        {
-            "@type": "SoftwareApplication",
-            "@id": "https://iaudit.global/#product",
-            name: "iAudit Global",
-            applicationCategory: "BusinessApplication",
-            operatingSystem: "Web",
-            url: "https://iaudit.global/",
-            description:
-                "ISO audit management software for planning, executing, and reporting ISO 9001, 14001, 45001, and 27001 audits using PDCA-based workflows, dashboards, and automated reporting.",
-            offers: {
-                "@type": "Offer",
-                price: "0",
-                priceCurrency: "USD",
-                description: "14-day free trial available with no credit card required",
-            },
-            publisher: {
-                "@id": "https://iaudit.global/#organization",
-            },
+            logo: { "@type": "ImageObject", url: "https://iaudit.global/iaudit-logo-new.png" },
+            description: "iAudit Global is an ISO audit management platform built by certified auditors.",
+            sameAs: ["https://www.linkedin.com/company/iaudit-global", "https://twitter.com/iauditglobal"],
         },
         {
             "@type": "WebPage",
@@ -93,39 +68,36 @@ const jsonLd = {
                 itemListElement: [
                     { "@type": "ListItem", position: 1, name: "Home", item: "https://iaudit.global" },
                     { "@type": "ListItem", position: 2, name: "Blog", item: "https://iaudit.global/blog" },
-                    {
-                        "@type": "ListItem",
-                        position: 3,
-                        name: "Common ISO 9001 Nonconformities in Manufacturing",
-                        item: pageUrl,
-                    },
+                    { "@type": "ListItem", position: 3, name: title, item: pageUrl },
                 ],
             },
         },
         {
             "@type": "BlogPosting",
             "@id": `${pageUrl}#blogposting`,
-            headline: "Common ISO 9001 Nonconformities in Manufacturing",
+            headline: title,
+            alternativeHeadline: "Common ISO 9001 Nonconformities in Manufacturing",
             description,
             url: pageUrl,
             inLanguage: "en-GB",
             author: {
-                "@type": "Organization",
-                name: "iAudit Global",
+                "@type": "Person",
+                name: "Mathew Chiweda",
+                url: "https://iaudit.global/author/mathew-chiweda",
             },
-            publisher: {
-                "@id": "https://iaudit.global/#organization",
-            },
+            publisher: { "@id": "https://iaudit.global/#organization" },
             datePublished: "2026-08-19",
-            dateModified: "2026-08-19",
+            dateModified: "2026-12-21",
             mainEntityOfPage: { "@id": `${pageUrl}#webpage` },
             image: ogImage,
             keywords: [
-                "ISO 9001 nonconformities manufacturing",
-                "common ISO 9001 findings",
-                "manufacturing internal audit",
+                "ISO 9001 audit findings",
+                "manufacturing nonconformities",
+                "calibration",
+                "traceability",
+                "corrective action",
             ],
-            articleSection: "ISO 9001 Quality Management",
+            articleSection: "ISO 9001",
         },
         {
             "@type": "FAQPage",
@@ -133,58 +105,58 @@ const jsonLd = {
             mainEntity: [
                 {
                     "@type": "Question",
-                    name: "What are the most common ISO 9001 nonconformities in manufacturing?",
+                    name: "What are common ISO 9001 audit findings in manufacturing?",
                     acceptedAnswer: {
                         "@type": "Answer",
-                        text: "The most common findings usually relate to document control (outdated instructions on the shopfloor), equipment calibration failures, and incomplete traceability records. These often occur because production pressure leads to informal workarounds that bypass the formal quality management system.",
+                        text: "Examples include an operator using an obsolete drawing, a line restarting before a required first-off inspection, or a gauge being used after its calibration due date. I also check for gaps in supplier approval, batch traceability, operator competence, product release and corrective action follow-up.",
                     },
                 },
                 {
                     "@type": "Question",
-                    name: "What is the difference between a major and a minor nonconformity?",
+                    name: "When should you raise a nonconformity in a manufacturing audit?",
                     acceptedAnswer: {
                         "@type": "Answer",
-                        text: "A minor nonconformity is a single lapse or isolated incident that doesn't indicate a total system failure. A major nonconformity occurs when a specific requirement of the ISO 9001 standard is not being met at all, or when multiple minor nonconformities suggest a significant breakdown in process control.",
+                        text: "I raise a nonconformity when objective evidence shows that a specific requirement was missed. The requirement may come from ISO 9001, a customer specification or an internal procedure. I record what applied, what I examined and where the gap occurred. How to distinguish a nonconformity from other audit findings.",
                     },
                 },
                 {
                     "@type": "Question",
-                    name: "Why do the same ISO 9001 nonconformities keep appearing in every audit?",
+                    name: "What should you check if a gauge is past its calibration due date?",
                     acceptedAnswer: {
                         "@type": "Answer",
-                        text: "Nonconformities recur when corrective actions focus on fixing the immediate problem rather than addressing the root cause. If the organisation doesn't analyse audit trends across cycles, the same systemic weaknesses remain, leading to the same findings in subsequent audits.",
+                        text: "I match the gauge ID and calibration history to the inspection records to establish when it was used. If the gauge was used for final acceptance outside its required calibration interval, I record the evidence and ask the process owner to assess which measurements and batches may be affected.",
                     },
                 },
                 {
                     "@type": "Question",
-                    name: "How can iAudit Global help reduce recurring nonconformities in manufacturing?",
+                    name: "How do you verify batch traceability during an ISO 9001 audit?",
                     acceptedAnswer: {
                         "@type": "Answer",
-                        text: "iAudit Global centralises your audit history, making it easy to identify recurring patterns across different sites and shifts. By linking evidence directly to findings and using automated corrective action tracking, the platform ensures that root cause analysis is performed and verified, preventing the same issues from reappearing.",
+                        text: "Where batch traceability is required, I select a shipped lot and trace it back through the release, production and material records. If parts were split, reworked or repacked, I check whether the records still connect them to the original lot.",
                     },
                 },
                 {
                     "@type": "Question",
-                    name: "How should a manufacturer handle a nonconformity identified during an internal audit?",
+                    name: "What is the difference between ISO 9001 clauses 8.6 and 8.7?",
                     acceptedAnswer: {
                         "@type": "Answer",
-                        text: 'Once identified, the nonconformity must be documented with clear evidence. The organisation should then implement an immediate correction (the "quick fix") followed by a formal corrective action process. This involves root cause analysis to understand why the gap occurred and a follow-up check to ensure the solution actually worked.',
+                        text: "Clause 8.6 covers product release, including evidence that acceptance criteria were met and who authorised release. Clause 8.7 covers how the factory identifies and controls nonconforming outputs to prevent unintended use or shipment. A batch shipped before a required test and a rejected batch returned to stock illustrate the two issues.",
                     },
                 },
                 {
                     "@type": "Question",
-                    name: 'What is "document control" on a manufacturing shopfloor?',
+                    name: "How can manufacturers prevent repeat ISO 9001 audit findings?",
                     acceptedAnswer: {
                         "@type": "Answer",
-                        text: 'Document control ensures that only the latest, approved versions of work instructions, drawings, and procedures are available to operators. A common audit finding is finding old or "unofficial" notes at a workstation, which can lead to production errors and inconsistent quality.',
+                        text: "I work with the process owner to understand what allowed the failure, then agree what evidence will show the change worked. If an overdue gauge was used for inspection, I’d check how the next gauge due for calibration is handled and review subsequent inspection records. How to verify corrective action before closure.",
                     },
                 },
                 {
                     "@type": "Question",
-                    name: "Why is traceability so important for ISO 9001 compliance?",
+                    name: "Where can I get a free ISO 9001 manufacturing audit checklist?",
                     acceptedAnswer: {
                         "@type": "Answer",
-                        text: "Traceability allows a manufacturer to track a product from raw materials through to the final delivery. During an audit, you must be able to prove which batch of material went into which product. If these records are missing or incomplete, it is often raised as a major nonconformity because it impacts the ability to manage a product recall.",
+                        text: "iAudit Global offers a free ISO 9001 manufacturing audit checklist covering areas such as traceability, calibration and corrective actions. Use it to prepare questions and choose which jobs, shifts and records to sample. Get the free manufacturing audit checklists.",
                     },
                 },
             ],
@@ -192,14 +164,11 @@ const jsonLd = {
     ],
 };
 
-export default function Iso9001ManufacturingNcBlogPage() {
+export default function CommonIso9001AuditFindingsManufacturingPage() {
     return (
         <>
-            <script
-                type="application/ld+json"
-                dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-            />
-            <Iso9001ManufacturingNcBlogContent />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+            <CommonIso9001AuditFindingsManufacturingBlogContent />
         </>
     );
 }

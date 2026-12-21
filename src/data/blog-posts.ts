@@ -13,6 +13,39 @@ export type BlogPost = {
 /** Single source of truth for the /blog listing. Add new posts here when published. */
 export const blogPosts: BlogPost[] = [
     {
+        slug: "what-should-you-check-in-supplier-audits-in-manufacturing",
+        title: "Manufacturing Supplier Audit Checklist for ISO 9001",
+        excerpt:
+            "Use this manufacturing supplier audit checklist to review production controls, batch traceability, product release and corrective actions. See what evidence to request.",
+        datePublished: "2026-12-21",
+        readTime: "11 Min Read",
+        image: "/images/blog/what-should-you-check-in-supplier-audits-in-manufacturing.jpg",
+        author: "Mathew Chiweda",
+        categories: ["Internal Auditing", "Manufacturing"],
+    },
+    {
+        slug: "internal-audit-programme-for-manufacturing-industry",
+        title: "How to Build an Internal Audit Programme for Manufacturing",
+        excerpt:
+            "Build an ISO 9001 internal audit programme for your factory. Prioritise processes, plan coverage across shifts and get free manufacturing audit checklists.",
+        datePublished: "2026-12-21",
+        readTime: "10 Min Read",
+        image: "/images/blog/internal-audit-programme-for-manufacturing-industry.jpg",
+        author: "Mathew Chiweda",
+        categories: ["Internal Auditing", "Manufacturing"],
+    },
+    {
+        slug: "how-to-build-an-audit-findings-register",
+        title: "How to Build an Audit Findings Register in Excel",
+        excerpt:
+            "Build an audit findings register in Excel. Use finding IDs, action owners and review dates to track overdue work and record the evidence needed for closure.",
+        datePublished: "2026-12-21",
+        readTime: "8 Min Read",
+        image: "/images/blog/how-to-build-an-audit-findings-register.jpg",
+        author: "Mathew Chiweda",
+        categories: ["Internal Auditing", "Audit Findings"],
+    },
+    {
         slug: "audit-findings-vs-nonconformities",
         title: "Audit Findings vs Nonconformities: What Is the Difference?",
         excerpt:
@@ -223,11 +256,11 @@ export const blogPosts: BlogPost[] = [
     },
     {
         slug: "common-iso-9001-nonconformities-manufacturing",
-        title: "Common ISO 9001 Nonconformities in Manufacturing",
+        title: "Common ISO 9001 Audit Findings in Manufacturing",
         excerpt:
-            "The manufacturing NCs that keep recurring—and how to close them with stronger process control and evidence.",
+            "See nine common ISO 9001 audit findings in manufacturing, with clause references, evidence to check and a free manufacturing audit checklist.",
         datePublished: "2026-08-19",
-        readTime: "9 Min Read",
+        readTime: "10 Min Read",
         image: "/images/blog/common-iso-9001-nonconformities-manufacturing.jpg",
         author: "Mathew Chiweda",
         categories: ["ISO 9001", "Manufacturing"],
@@ -555,6 +588,7 @@ export const blogTaxonomy: BlogCategoryGroup[] = [
                 id: "iso-internal-audits",
                 label: "ISO Internal Audits",
                 slugs: [
+                    "internal-audit-programme-for-manufacturing-industry",
                     "iso-14001-2026-internal-audit-checklist",
                     "empowering-culture-continuous-improvement",
                     "why-internal-audits-are-critical-in-manufacturing",
@@ -566,6 +600,8 @@ export const blogTaxonomy: BlogCategoryGroup[] = [
                 id: "audit-planning",
                 label: "Audit Planning",
                 slugs: [
+                    "what-should-you-check-in-supplier-audits-in-manufacturing",
+                    "internal-audit-programme-for-manufacturing-industry",
                     "how-to-schedule-an-effective-internal-audit-programme",
                     "how-to-manage-iso-audits-across-multiple-sites",
                 ],
@@ -574,6 +610,8 @@ export const blogTaxonomy: BlogCategoryGroup[] = [
                 id: "audit-findings",
                 label: "Audit Findings",
                 slugs: [
+                    "what-should-you-check-in-supplier-audits-in-manufacturing",
+                    "how-to-build-an-audit-findings-register",
                     "audit-findings-vs-nonconformities",
                     "how-to-track-internal-audit-findings",
                     "internal-audit-findings-explained",
@@ -585,6 +623,8 @@ export const blogTaxonomy: BlogCategoryGroup[] = [
                 id: "corrective-actions",
                 label: "Corrective Actions",
                 slugs: [
+                    "what-should-you-check-in-supplier-audits-in-manufacturing",
+                    "how-to-build-an-audit-findings-register",
                     "how-to-track-internal-audit-findings",
                     "corrective-actions-after-an-internal-audit-findings-to-closure",
                     "top-non-conformities-in-iso-9001",
@@ -624,6 +664,7 @@ export const blogTaxonomy: BlogCategoryGroup[] = [
                 id: "iso-9001-auditing",
                 label: "ISO 9001 Auditing",
                 slugs: [
+                    "what-should-you-check-in-supplier-audits-in-manufacturing",
                     "iso-9001-2026-requirements-explained",
                     "why-internal-audits-are-critical-in-manufacturing",
                     "how-to-audit-risk-based-thinking",
@@ -711,6 +752,8 @@ export const blogTaxonomy: BlogCategoryGroup[] = [
                 id: "manufacturing",
                 label: "Manufacturing",
                 slugs: [
+                    "what-should-you-check-in-supplier-audits-in-manufacturing",
+                    "internal-audit-programme-for-manufacturing-industry",
                     "why-internal-audits-are-critical-in-manufacturing",
                     "common-iso-9001-nonconformities-manufacturing",
                     "risk-based-auditing-in-manufacturing",
@@ -853,7 +896,7 @@ export function getFeaturedPosts(posts: BlogPost[] = blogPosts, limit = 3) {
 }
 
 export function getAllPostsSorted(posts: BlogPost[] = blogPosts) {
-    return [...posts].sort((a, b) => (a.datePublished < b.datePublished ? 1 : -1));
+    return [...posts].sort((a, b) => b.datePublished.localeCompare(a.datePublished));
 }
 
 /** Match author names case-insensitively. */
