@@ -52,7 +52,7 @@ export default function Footer() {
         {
             title: "Cyber Security",
             items: [
-                { name: "Cyphers", path: "/cybersecurity/cyphers" },
+                { name: "Cyphers", path: "https://cypherssecurity.com/", external: true },
             ],
         },
         {

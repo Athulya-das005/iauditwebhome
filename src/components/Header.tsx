@@ -185,7 +185,7 @@ export default function Header() {
                 {
                     title: "Cybersecurity",
                     items: [
-                        { label: "Cyphers", href: "/cybersecurity/cyphers" },
+                        { label: "Cyphers", href: "https://cypherssecurity.com/" },
                     ],
                 },
             ],
@@ -660,6 +660,9 @@ export default function Header() {
                                             <li key={lIdx}>
                                                 <Link
                                                     href={link.href}
+                                                    {...(link.href.startsWith("http")
+                                                        ? { target: "_blank", rel: "noopener noreferrer" }
+                                                        : {})}
                                                     style={{
                                                         fontSize: "0.92rem",
                                                         color: "#111827",
@@ -983,6 +986,9 @@ export default function Header() {
                                                                               <Link
                                                                                   key={lIdx}
                                                                                   href={link.href}
+                                                                                  {...(link.href.startsWith("http")
+                                                                                      ? { target: "_blank", rel: "noopener noreferrer" }
+                                                                                      : {})}
                                                                                   onClick={() => setIsMenuOpen(false)}
                                                                                   style={{
                                                                                       fontSize: "1rem",
