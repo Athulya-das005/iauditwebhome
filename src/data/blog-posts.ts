@@ -13,6 +13,50 @@ export type BlogPost = {
 /** Single source of truth for the /blog listing. Add new posts here when published. */
 export const blogPosts: BlogPost[] = [
     {
+        slug: "how-to-use-audit-findings-to-change-future-audit-priorities",
+        title: "How to Use Audit Findings to Change Future Audit Priorities",
+        excerpt:
+            "Learn how to use audit findings to prioritise future internal audits, identify recurring issues, adjust audit frequency and improve audit coverage.",
+        datePublished: "2026-12-28",
+        readTime: "10 Min Read",
+        image: "/images/blog/how-to-use-audit-findings-to-change-future-audit-priorities.jpg",
+        author: "Mathew Chiweda",
+        categories: ["Internal Auditing", "ISO 9001"],
+    },
+    {
+        slug: "risk-based-audit-planning-how-to-prioritise-what-to-audit",
+        title: "Risk-Based Audit Planning: How to Prioritise What to Audit",
+        excerpt:
+            "Learn how risk-based audit planning helps prioritise internal audits using process risks, previous findings, operational changes and performance data.",
+        datePublished: "2026-12-28",
+        readTime: "9 Min Read",
+        image: "/images/blog/risk-based-audit-planning-how-to-prioritise-what-to-audit.jpg",
+        author: "Mathew Chiweda",
+        categories: ["Internal Auditing", "ISO 9001"],
+    },
+    {
+        slug: "how-often-should-high-risk-processes-be-audited",
+        title: "How Often Should High-Risk Processes Be Audited?",
+        excerpt:
+            "Learn how to determine audit frequency for high-risk processes under ISO 9001, when to increase audit frequency and when to extend audit intervals.",
+        datePublished: "2026-12-28",
+        readTime: "8 Min Read",
+        image: "/images/blog/how-often-should-high-risk-processes-be-audited.jpg",
+        author: "Mathew Chiweda",
+        categories: ["Internal Auditing", "ISO 9001"],
+    },
+    {
+        slug: "how-to-build-a-risk-based-internal-audit-programme",
+        title: "How to Build a Risk-Based Internal Audit Programme",
+        excerpt:
+            "Learn how to build a risk-based internal audit programme for ISO 9001 with six practical steps, a worked example and guidance on allocating audit resources.",
+        datePublished: "2026-12-28",
+        readTime: "13 Min Read",
+        image: "/images/blog/how-to-build-a-risk-based-internal-audit-programme.jpg",
+        author: "Mathew Chiweda",
+        categories: ["Internal Auditing", "ISO 9001"],
+    },
+    {
         slug: "what-should-you-check-in-supplier-audits-in-manufacturing",
         title: "Manufacturing Supplier Audit Checklist for ISO 9001",
         excerpt:
@@ -588,6 +632,10 @@ export const blogTaxonomy: BlogCategoryGroup[] = [
                 id: "iso-internal-audits",
                 label: "ISO Internal Audits",
                 slugs: [
+                    "how-to-use-audit-findings-to-change-future-audit-priorities",
+                    "risk-based-audit-planning-how-to-prioritise-what-to-audit",
+                    "how-often-should-high-risk-processes-be-audited",
+                    "how-to-build-a-risk-based-internal-audit-programme",
                     "internal-audit-programme-for-manufacturing-industry",
                     "iso-14001-2026-internal-audit-checklist",
                     "empowering-culture-continuous-improvement",
@@ -600,6 +648,10 @@ export const blogTaxonomy: BlogCategoryGroup[] = [
                 id: "audit-planning",
                 label: "Audit Planning",
                 slugs: [
+                    "how-to-use-audit-findings-to-change-future-audit-priorities",
+                    "risk-based-audit-planning-how-to-prioritise-what-to-audit",
+                    "how-often-should-high-risk-processes-be-audited",
+                    "how-to-build-a-risk-based-internal-audit-programme",
                     "what-should-you-check-in-supplier-audits-in-manufacturing",
                     "internal-audit-programme-for-manufacturing-industry",
                     "how-to-schedule-an-effective-internal-audit-programme",
@@ -610,6 +662,7 @@ export const blogTaxonomy: BlogCategoryGroup[] = [
                 id: "audit-findings",
                 label: "Audit Findings",
                 slugs: [
+                    "how-to-use-audit-findings-to-change-future-audit-priorities",
                     "what-should-you-check-in-supplier-audits-in-manufacturing",
                     "how-to-build-an-audit-findings-register",
                     "audit-findings-vs-nonconformities",
@@ -623,6 +676,7 @@ export const blogTaxonomy: BlogCategoryGroup[] = [
                 id: "corrective-actions",
                 label: "Corrective Actions",
                 slugs: [
+                    "how-to-use-audit-findings-to-change-future-audit-priorities",
                     "what-should-you-check-in-supplier-audits-in-manufacturing",
                     "how-to-build-an-audit-findings-register",
                     "how-to-track-internal-audit-findings",
@@ -639,6 +693,10 @@ export const blogTaxonomy: BlogCategoryGroup[] = [
                 id: "risk-based-auditing",
                 label: "Risk-Based Auditing",
                 slugs: [
+                    "how-to-use-audit-findings-to-change-future-audit-priorities",
+                    "risk-based-audit-planning-how-to-prioritise-what-to-audit",
+                    "how-often-should-high-risk-processes-be-audited",
+                    "how-to-build-a-risk-based-internal-audit-programme",
                     "how-to-maintain-an-iso-9001-risk-register",
                     "risk-based-auditing-in-manufacturing",
                     "how-to-audit-risk-based-thinking",
@@ -664,6 +722,10 @@ export const blogTaxonomy: BlogCategoryGroup[] = [
                 id: "iso-9001-auditing",
                 label: "ISO 9001 Auditing",
                 slugs: [
+                    "how-to-use-audit-findings-to-change-future-audit-priorities",
+                    "risk-based-audit-planning-how-to-prioritise-what-to-audit",
+                    "how-often-should-high-risk-processes-be-audited",
+                    "how-to-build-a-risk-based-internal-audit-programme",
                     "what-should-you-check-in-supplier-audits-in-manufacturing",
                     "iso-9001-2026-requirements-explained",
                     "why-internal-audits-are-critical-in-manufacturing",
@@ -675,6 +737,7 @@ export const blogTaxonomy: BlogCategoryGroup[] = [
                 id: "nonconformities",
                 label: "Nonconformities",
                 slugs: [
+                    "how-to-use-audit-findings-to-change-future-audit-priorities",
                     "top-non-conformities-in-iso-9001",
                     "common-iso-9001-nonconformities-manufacturing",
                     "corrective-actions-after-an-internal-audit-findings-to-closure",
@@ -684,6 +747,10 @@ export const blogTaxonomy: BlogCategoryGroup[] = [
                 id: "risk-based-thinking",
                 label: "Risk-Based Thinking",
                 slugs: [
+                    "how-to-use-audit-findings-to-change-future-audit-priorities",
+                    "risk-based-audit-planning-how-to-prioritise-what-to-audit",
+                    "how-often-should-high-risk-processes-be-audited",
+                    "how-to-build-a-risk-based-internal-audit-programme",
                     "how-to-maintain-an-iso-9001-risk-register",
                     "risk-based-thinking-in-iso-9001",
                     "how-to-audit-risk-based-thinking",
@@ -752,6 +819,9 @@ export const blogTaxonomy: BlogCategoryGroup[] = [
                 id: "manufacturing",
                 label: "Manufacturing",
                 slugs: [
+                    "how-to-use-audit-findings-to-change-future-audit-priorities",
+                    "risk-based-audit-planning-how-to-prioritise-what-to-audit",
+                    "how-often-should-high-risk-processes-be-audited",
                     "what-should-you-check-in-supplier-audits-in-manufacturing",
                     "internal-audit-programme-for-manufacturing-industry",
                     "why-internal-audits-are-critical-in-manufacturing",
