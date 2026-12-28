@@ -72,4 +72,10 @@ export const hallOfFameResearchers: HallOfFameResearcher[] = [
         linkedIn: "https://www.linkedin.com/in/omkar-dalavi-3b3a1733b/",
         reportCount: 1,
     },
+    {
+        id: "kalaiselvan-g",
+        name: "Kalaiselvan G.",
+        linkedIn: "https://www.linkedin.com/in/kalaiselvan-g/",
+        reportCount: 2,
+    },
 ];
